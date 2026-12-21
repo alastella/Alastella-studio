@@ -15,6 +15,7 @@
   --tape-soft: #fff1a6;
   --sign: #ff5a1f;          /* HazardSign's own colour, used only on its card */
   --eyeline: #2a4dff;       /* Eyeline's own colour (lens blue), used only on its card */
+  --captain: #0a66ff;       /* Captain's own colour (its icon's blue), used only on its card */
 
   --f-display: var(--font-display), ui-sans-serif, system-ui, sans-serif;
   --f-mono: var(--font-mono), ui-monospace, monospace;

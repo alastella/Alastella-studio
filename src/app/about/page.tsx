@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { FloatCta } from "@/components/FloatCta";
+import { CaptainCta } from "@/components/CaptainCta";
 import { LegalPage } from "@/components/LegalPage";
 import { PRODUCTS } from "@/components/ui";
 import { COMPANY } from "@/lib/company";
 
 export const metadata: Metadata = {
   title: "About: Alastella",
-  description: "Alastella is an AI software development company building AI software for everyday use: Eyeline Studio, Eyeline Float and HazardSign AI. Private by default, fairly priced in naira.",
+  description: "Alastella is an AI software development company building AI software for everyday use: Captain, Eyeline Studio and HazardSign AI. Private by default, fairly priced in naira.",
   alternates: { canonical: "/about" },
 };
 
@@ -27,7 +27,7 @@ export default function About() {
 
       <h2 className="legal__h">What we make</h2>
       <ul>
-        <li><a href={PRODUCTS.eyelineFloat} target="_blank" rel="noreferrer">Eyeline Float</a>: an AI co-pilot for live interviews and calls, on Mac and Windows.</li>
+        <li><a href={PRODUCTS.captain} target="_blank" rel="noreferrer">Captain</a>: an interview co-pilot that shows talking points from your résumé under your webcam, on Mac and Windows.</li>
         <li><a href={PRODUCTS.eyeline} target="_blank" rel="noreferrer">Eyeline Studio</a>: a teleprompter under your camera that records your takes on your device.</li>
         <li><a href={PRODUCTS.hazardsign} target="_blank" rel="noreferrer">HazardSign AI</a>: sign PDFs, photos and any other file in your browser, without the document leaving your device.</li>
       </ul>
@@ -46,7 +46,7 @@ export default function About() {
         on the <Link href="/company">Company</Link> page.{COMPANY.email && <> To get in touch, email <a href={`mailto:${COMPANY.email}`}>{COMPANY.email}</a>.</>}
       </p>
 
-      <FloatCta />
+      <CaptainCta />
     </LegalPage>
   );
 }

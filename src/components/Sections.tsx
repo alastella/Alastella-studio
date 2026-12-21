@@ -81,27 +81,27 @@ export function Tools() {
           </motion.li>
 
           {/* 03 — live */}
-          <motion.li className="tool tool--eye tool--float" variants={card} transition={{ duration: 1, ease: EASE }}>
+          <motion.li className="tool tool--captain" variants={card} transition={{ duration: 1, ease: EASE }}>
             <div className="tool__top">
               <span className="mono tool__no">03</span>
               <span className="tool__status mono"><i />Live</span>
             </div>
             <div className="tool__brand">
-              <Image src="/eyeline-float-mark.svg" alt="" width={72} height={72} unoptimized />
+              <Image src="/captain-mark.svg" alt="" width={72} height={72} unoptimized />
               <div>
-                <h3 className="h3">Eyeline Float</h3>
-                <p className="mono tool__kind">AI co-pilot for live interviews</p>
+                <h3 className="h3">Captain</h3>
+                <p className="mono tool__kind">Interview co-pilot</p>
               </div>
             </div>
             <p className="body tool__desc">
-              An AI co-pilot for live interviews and calls. It hears the question you are asked and puts the answer on a thin strip under your webcam, on Mac or Windows, hidden from screen sharing on Zoom, Meet and Teams.
+              Never freeze in an interview again. As each question is asked, Captain shows short talking points from your own résumé and the job description in a thin strip under your webcam, so you keep eye contact and answer in your own words.
             </p>
             <ul className="tool__facts mono">
               <li>Mac and Windows</li>
-              <li>Hidden from screen share</li>
-              <li>₦5,000 / month</li>
+              <li>Credits from ₦6,000</li>
+              <li>Pro ₦10,000 / month</li>
             </ul>
-            <ButtonLink href={PRODUCTS.eyelineFloat} variant="ink" external>Download Eyeline Float</ButtonLink>
+            <ButtonLink href={PRODUCTS.captain} variant="ink" external>Get Captain</ButtonLink>
           </motion.li>
 
         </motion.ul>
@@ -115,6 +115,7 @@ export function Tools() {
         @media (hover: hover) and (pointer: fine) {
           .tool--sign:hover { transform: translateY(-6px); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 8%, transparent), 0 40px 70px -40px rgba(255,90,31,.45); }
           .tool--eye:hover { transform: translateY(-6px); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 8%, transparent), 0 40px 70px -40px rgba(42,77,255,.45); }
+          .tool--captain:hover { transform: translateY(-6px); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 8%, transparent), 0 40px 70px -40px rgba(10,102,255,.45); }
         }
         .tool__top { display: flex; justify-content: space-between; align-items: center; }
         .tool__no { font-size: .8em; color: var(--muted); }
@@ -128,10 +129,11 @@ export function Tools() {
         .tool__brand img { width: 3.6em; height: 3.6em; }
         .tool__kind { font-size: .75em; color: var(--sign); text-transform: uppercase; letter-spacing: .08em; margin-top: .25em; }
         .tool--eye .tool__kind { color: var(--eyeline); }
+        .tool--captain .tool__kind { color: var(--captain); }
         .tool__desc { font-size: 1em; line-height: 1.55; }
         .tool__facts { list-style: none; display: flex; flex-wrap: wrap; gap: .5em; font-size: .72em; margin-top: auto; }
         .tool__facts li { padding: .45em .8em; border-radius: 99px; background: var(--bone-2); color: var(--ink-2); }
-        .tool--sign .btn, .tool--eye .btn { align-self: flex-start; }
+        .tool--sign .btn, .tool--eye .btn, .tool--captain .btn { align-self: flex-start; }
         .tool--soon { grid-column: 1 / -1; background: transparent; box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--ink) 14%, transparent); }
         .tool__tape { position: relative; height: 7.5em; border-radius: 1em; overflow: hidden; display: grid; place-items: center;
           background: repeating-linear-gradient(-45deg, color-mix(in srgb, var(--ink) 7%, transparent) 0 .9em, transparent .9em 1.8em); }

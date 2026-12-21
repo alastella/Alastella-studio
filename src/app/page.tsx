@@ -42,12 +42,12 @@ const jsonLd = {
     },
     {
       "@type": "SoftwareApplication",
-      name: "Eyeline Float",
-      url: "https://eyeline.alastella.com/float",
-      description: "An AI co-pilot for live interviews and calls, on a strip under your webcam that stays hidden from screen sharing.",
+      name: "Captain",
+      url: "https://captain.alastella.com/",
+      description: "Never freeze in an interview again. As each question is asked, Captain shows short talking points from your own résumé and the job description in a thin strip under your webcam, so you keep eye contact and answer in your own words. For Mac and Windows.",
       applicationCategory: "BusinessApplication",
       operatingSystem: "macOS, Windows",
-      offers: { "@type": "Offer", price: "5000", priceCurrency: "NGN" },
+      offers: { "@type": "Offer", price: "6000", priceCurrency: "NGN" },
       publisher: { "@id": "https://www.alastella.com/#org" },
     },
     {

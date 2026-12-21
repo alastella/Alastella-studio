@@ -6,7 +6,7 @@ import { COMPANY } from "@/lib/company";
 
 export const metadata: Metadata = {
   title: "Company: Alastella",
-  description: `Alastella is the trading name of ${COMPANY.legalName}, the company that builds and operates HazardSign AI, Eyeline Studio and Eyeline Float.`,
+  description: `Alastella is the trading name of ${COMPANY.legalName}, the company that builds and operates HazardSign AI, Eyeline Studio and Captain.`,
   alternates: { canonical: "/company" },
 };
 
@@ -26,7 +26,7 @@ export default function Company() {
       <ul>
         <li><a href={PRODUCTS.hazardsign} target="_blank" rel="noreferrer">HazardSign AI</a></li>
         <li><a href={PRODUCTS.eyeline} target="_blank" rel="noreferrer">Eyeline Studio</a></li>
-        <li><a href={PRODUCTS.eyelineFloat} target="_blank" rel="noreferrer">Eyeline Float</a></li>
+        <li><a href={PRODUCTS.captain} target="_blank" rel="noreferrer">Captain</a></li>
       </ul>
       <p>
         Hazardsecurity (hazardsecurity.xyz) is a former name of Alastella. Each product has its own privacy policy and terms, linked

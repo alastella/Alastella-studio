@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { FloatCta } from "@/components/FloatCta";
+import { CaptainCta } from "@/components/CaptainCta";
 import { LegalPage } from "@/components/LegalPage";
 import { COMPANY } from "@/lib/company";
 
 export const metadata: Metadata = {
   title: "Careers: Alastella",
-  description: "Work with Alastella, the AI software company behind Eyeline Studio, Eyeline Float and HazardSign AI. See whether we're hiring and how to introduce yourself.",
+  description: "Work with Alastella, the AI software company behind Captain, Eyeline Studio and HazardSign AI. See whether we're hiring and how to introduce yourself.",
   alternates: { canonical: "/careers" },
 };
 
@@ -32,7 +32,7 @@ export default function Careers() {
         Read <Link href="/about">about Alastella</Link> to see what we make and how we build.
       </p>
 
-      <FloatCta heading="While you're here, try Eyeline Float" />
+      <CaptainCta heading="While you're here, try Captain" />
     </LegalPage>
   );
 }

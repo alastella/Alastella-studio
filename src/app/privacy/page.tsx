@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/privacy" },
 };
 
-// This page covers www.alastella.com only. Each product (HazardSign AI, Eyeline Studio, Eyeline Float, meetadev) has its own policy.
+// This page covers www.alastella.com only. Each product (HazardSign AI, Eyeline Studio, Captain, meetadev) has its own policy.
 export default function Privacy() {
   const mail = COMPANY.email && <a href={`mailto:${COMPANY.email}`}>{COMPANY.email}</a>;
   return (

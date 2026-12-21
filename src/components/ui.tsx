@@ -56,7 +56,7 @@ export function ButtonLink({ href, children, variant = "ink", external = false }
 export const PRODUCTS = {
   hazardsign: "https://sign.alastella.com",
   eyeline: "https://eyeline.alastella.com",
-  eyelineFloat: "https://eyeline.alastella.com/float",
+  captain: "https://captain.alastella.com",
   meetadev: "https://www.meetadev.xyz",
   youWrapped: "https://wrapped.alastella.com",
 };

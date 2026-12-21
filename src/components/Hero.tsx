@@ -117,7 +117,7 @@ export function Hero() {
         </motion.p>
         <motion.div className="hero__ctas" initial={reduce ? false : { opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 1, ease: EASE, delay: 1.05 }}>
           <ButtonLink href="#tools" variant="tape">Explore the products</ButtonLink>
-          <ButtonLink href={PRODUCTS.eyelineFloat} variant="ghost" external>Get Eyeline Float</ButtonLink>
+          <ButtonLink href={PRODUCTS.captain} variant="ghost" external>Get Captain</ButtonLink>
         </motion.div>
       </div>
 
