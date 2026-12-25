@@ -15,6 +15,8 @@ export function SiteFooter({ home = false }: { home?: boolean }) {
           <a href={PRODUCTS.hazardsign} target="_blank" rel="noreferrer">HazardSign AI</a>
           <a href={PRODUCTS.eyeline} target="_blank" rel="noreferrer">Eyeline Studio</a>
           <a href={PRODUCTS.captain} target="_blank" rel="noreferrer">Captain</a>
+          <a href={PRODUCTS.xanthe} target="_blank" rel="noreferrer">Xanthe</a>
+          <a href={PRODUCTS.pelicity} target="_blank" rel="noreferrer">Pelicity</a>
           <Link href="/about">About</Link>
           <Link href="/careers">Careers</Link>
           <Link href="/brand">Brand</Link>

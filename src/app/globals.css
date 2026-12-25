@@ -16,6 +16,8 @@
   --sign: #ff5a1f;          /* HazardSign's own colour, used only on its card */
   --eyeline: #2a4dff;       /* Eyeline's own colour (lens blue), used only on its card */
   --captain: #0a66ff;       /* Captain's own colour (its icon's blue), used only on its card */
+  --xanthe: #43338a;        /* Xanthe's own colour (iris), used only on its card */
+  --pelicity: #855700;      /* Pelicity's amber, darkened so small text is readable */
 
   --f-display: var(--font-display), ui-sans-serif, system-ui, sans-serif;
   --f-mono: var(--font-mono), ui-monospace, monospace;

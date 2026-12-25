@@ -7,7 +7,7 @@ import { COMPANY } from "@/lib/company";
 
 export const metadata: Metadata = {
   title: "About: Alastella",
-  description: "Alastella is an AI software development company building AI software for everyday use: Captain, Eyeline Studio and HazardSign AI. Private by default, fairly priced in naira.",
+  description: "Alastella is an AI software development company building AI software for everyday use. Its products are Captain, Xanthe, Eyeline Studio, HazardSign AI and Pelicity. Private by default, fairly priced in naira.",
   alternates: { canonical: "/about" },
 };
 
@@ -28,8 +28,10 @@ export default function About() {
       <h2 className="legal__h">What we make</h2>
       <ul>
         <li><a href={PRODUCTS.captain} target="_blank" rel="noreferrer">Captain</a>: an interview co-pilot that shows talking points from your résumé under your webcam, on Mac and Windows.</li>
+        <li><a href={PRODUCTS.xanthe} target="_blank" rel="noreferrer">Xanthe</a>: shows you the next step on your own screen, and points to mistakes before you send, on Mac and Windows.</li>
         <li><a href={PRODUCTS.eyeline} target="_blank" rel="noreferrer">Eyeline Studio</a>: a teleprompter under your camera that records your takes on your device.</li>
         <li><a href={PRODUCTS.hazardsign} target="_blank" rel="noreferrer">HazardSign AI</a>: sign PDFs, photos and any other file in your browser, without the document leaving your device.</li>
+        <li><a href={PRODUCTS.pelicity} target="_blank" rel="noreferrer">Pelicity</a>: pick real hardware parts, see if they fit together, and see what you could build.</li>
       </ul>
 
       <h2 className="legal__h">How we build</h2>

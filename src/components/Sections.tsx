@@ -104,18 +104,71 @@ export function Tools() {
             <ButtonLink href={PRODUCTS.captain} variant="ink" external>Get Captain</ButtonLink>
           </motion.li>
 
+          {/* 04 — live */}
+          <motion.li className="tool tool--xanthe" variants={card} transition={{ duration: 1, ease: EASE }}>
+            <div className="tool__top">
+              <span className="mono tool__no">04</span>
+              <span className="tool__status mono"><i />Live</span>
+            </div>
+            <div className="tool__brand">
+              <Image src="/xanthe-mark.svg" alt="" width={72} height={72} unoptimized />
+              <div>
+                <h3 className="h3">Xanthe</h3>
+                <p className="mono tool__kind">On-screen guide</p>
+              </div>
+            </div>
+            <p className="body tool__desc">
+              Get it right the first time. Show Xanthe what&apos;s wanted, and it guides you through the task on your own screen. Press one key before you send, and it points to anything that doesn&apos;t match. It never types or sends for you.
+            </p>
+            <ul className="tool__facts mono">
+              <li>Mac and Windows</li>
+              <li>Guides and checks</li>
+              <li>Needs an access code</li>
+            </ul>
+            <ButtonLink href={PRODUCTS.xanthe} variant="ink" external>Get Xanthe</ButtonLink>
+          </motion.li>
+
+          {/* 05 — live */}
+          <motion.li className="tool tool--pelicity" variants={card} transition={{ duration: 1, ease: EASE }}>
+            <div className="tool__top">
+              <span className="mono tool__no">05</span>
+              <span className="tool__status mono"><i />Live</span>
+            </div>
+            <div className="tool__brand">
+              <Image src="/pelicity-mark.svg" alt="" width={72} height={72} unoptimized />
+              <div>
+                <h3 className="h3">Pelicity</h3>
+                <p className="mono tool__kind">Hardware parts checker</p>
+              </div>
+            </div>
+            <p className="body tool__desc">
+              See what your parts can make. Pick real hardware by name and model, watch it come together in 3D, and find out if it fits, what could go wrong and what you could build with it.
+            </p>
+            <ul className="tool__facts mono">
+              <li>Free</li>
+              <li>No account</li>
+              <li>141 checked parts</li>
+            </ul>
+            <ButtonLink href={PRODUCTS.pelicity} variant="ink" external>Open Pelicity</ButtonLink>
+          </motion.li>
+
         </motion.ul>
       </div>
 
       <style>{`
         .tools__head { display: grid; gap: 1.75em; max-width: 46em; margin-bottom: 4.5em; }
-        .shelf { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25em; align-items: stretch; }
+        .shelf { list-style: none; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 1.25em; align-items: stretch; }
+        /* Three on the first row, then two wider ones, so the last row is never left short. */
+        .shelf .tool { grid-column: span 2; }
+        .shelf .tool:nth-child(n+4) { grid-column: span 3; }
         .tool { position: relative; display: flex; flex-direction: column; gap: 1.4em; padding: 2em; border-radius: 1.5em; background: #faf9f5;
           box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 8%, transparent); transition: transform .5s var(--ease), box-shadow .5s var(--ease); }
         @media (hover: hover) and (pointer: fine) {
           .tool--sign:hover { transform: translateY(-6px); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 8%, transparent), 0 40px 70px -40px rgba(255,90,31,.45); }
           .tool--eye:hover { transform: translateY(-6px); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 8%, transparent), 0 40px 70px -40px rgba(42,77,255,.45); }
           .tool--captain:hover { transform: translateY(-6px); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 8%, transparent), 0 40px 70px -40px rgba(10,102,255,.45); }
+          .tool--xanthe:hover { transform: translateY(-6px); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 8%, transparent), 0 40px 70px -40px rgba(67,51,138,.45); }
+          .tool--pelicity:hover { transform: translateY(-6px); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 8%, transparent), 0 40px 70px -40px rgba(245,169,29,.45); }
         }
         .tool__top { display: flex; justify-content: space-between; align-items: center; }
         .tool__no { font-size: .8em; color: var(--muted); }
@@ -130,17 +183,19 @@ export function Tools() {
         .tool__kind { font-size: .75em; color: var(--sign); text-transform: uppercase; letter-spacing: .08em; margin-top: .25em; }
         .tool--eye .tool__kind { color: var(--eyeline); }
         .tool--captain .tool__kind { color: var(--captain); }
+        .tool--xanthe .tool__kind { color: var(--xanthe); }
+        .tool--pelicity .tool__kind { color: var(--pelicity); }
         .tool__desc { font-size: 1em; line-height: 1.55; }
         .tool__facts { list-style: none; display: flex; flex-wrap: wrap; gap: .5em; font-size: .72em; margin-top: auto; }
         .tool__facts li { padding: .45em .8em; border-radius: 99px; background: var(--bone-2); color: var(--ink-2); }
-        .tool--sign .btn, .tool--eye .btn, .tool--captain .btn { align-self: flex-start; }
+        .tool .btn { align-self: flex-start; }
         .tool--soon { grid-column: 1 / -1; background: transparent; box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--ink) 14%, transparent); }
         .tool__tape { position: relative; height: 7.5em; border-radius: 1em; overflow: hidden; display: grid; place-items: center;
           background: repeating-linear-gradient(-45deg, color-mix(in srgb, var(--ink) 7%, transparent) 0 .9em, transparent .9em 1.8em); }
         .tool__tape span { font-family: var(--f-mono); font-size: .7em; letter-spacing: .16em; background: var(--tape); padding: .5em 1em; transform: rotate(-3deg); }
         .tool__link { font-size: .78em; color: var(--ink-2); margin-top: auto; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--tape-2); }
         .tool__link:hover { color: var(--ink); }
-        @media (max-width: 1023px) { .shelf { grid-template-columns: 1fr 1fr; } }
+        @media (max-width: 1023px) { .shelf { grid-template-columns: 1fr 1fr; } .shelf .tool, .shelf .tool:nth-child(n+4) { grid-column: auto; } .shelf .tool:last-child:nth-child(odd) { grid-column: 1 / -1; } }
         @media (max-width: 600px) { .shelf { grid-template-columns: 1fr; } .tool { padding: 1.5em; } }
       `}</style>
     </section>

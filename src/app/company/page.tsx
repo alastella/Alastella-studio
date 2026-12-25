@@ -6,7 +6,7 @@ import { COMPANY } from "@/lib/company";
 
 export const metadata: Metadata = {
   title: "Company: Alastella",
-  description: `Alastella is the trading name of ${COMPANY.legalName}, the company that builds and operates HazardSign AI, Eyeline Studio and Captain.`,
+  description: `Alastella is the trading name of ${COMPANY.legalName}, the company that builds and operates HazardSign AI, Eyeline Studio, Captain, Xanthe and Pelicity.`,
   alternates: { canonical: "/company" },
 };
 
@@ -27,10 +27,13 @@ export default function Company() {
         <li><a href={PRODUCTS.hazardsign} target="_blank" rel="noreferrer">HazardSign AI</a></li>
         <li><a href={PRODUCTS.eyeline} target="_blank" rel="noreferrer">Eyeline Studio</a></li>
         <li><a href={PRODUCTS.captain} target="_blank" rel="noreferrer">Captain</a></li>
+        <li><a href={PRODUCTS.xanthe} target="_blank" rel="noreferrer">Xanthe</a></li>
+        <li><a href={PRODUCTS.pelicity} target="_blank" rel="noreferrer">Pelicity</a></li>
       </ul>
       <p>
-        Hazardsecurity (hazardsecurity.xyz) is a former name of Alastella. Each product has its own privacy policy and terms, linked
-        from inside the product.
+        Hazardsecurity (hazardsecurity.xyz) is a former name of Alastella. HazardSign AI, Eyeline Studio and Captain each have
+        their own privacy policy and terms, and Xanthe has its own privacy policy, all linked from inside the product. Pelicity has no
+        accounts and doesn&apos;t ask for your details.
       </p>
       <h2 className="legal__h">Getting in touch</h2>
       <p>

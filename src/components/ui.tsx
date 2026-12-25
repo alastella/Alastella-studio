@@ -57,6 +57,8 @@ export const PRODUCTS = {
   hazardsign: "https://sign.alastella.com",
   eyeline: "https://eyeline.alastella.com",
   captain: "https://captain.alastella.com",
+  xanthe: "https://xanthe.alastella.com",
+  pelicity: "https://pelicity.alastella.com",
   meetadev: "https://www.meetadev.xyz",
   youWrapped: "https://wrapped.alastella.com",
 };

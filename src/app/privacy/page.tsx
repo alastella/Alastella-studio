@@ -9,14 +9,14 @@ export const metadata: Metadata = {
   alternates: { canonical: "/privacy" },
 };
 
-// This page covers www.alastella.com only. Each product (HazardSign AI, Eyeline Studio, Captain, meetadev) has its own policy.
+// This page covers www.alastella.com only. HazardSign AI, Eyeline Studio, Captain, Xanthe and meetadev have their own policies. Pelicity takes no personal details.
 export default function Privacy() {
   const mail = COMPANY.email && <a href={`mailto:${COMPANY.email}`}>{COMPANY.email}</a>;
   return (
     <LegalPage
       eyebrow="Last updated 2 November 2026"
       title="Privacy on this website"
-      lead="This page is about www.alastella.com only. Each of our products has its own privacy policy, linked from inside the product."
+      lead="This page is about www.alastella.com only. Our products that handle personal details have their own privacy policies, linked from inside each product."
     >
       <h2 className="legal__h">Who is responsible</h2>
       <p>

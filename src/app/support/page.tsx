@@ -5,7 +5,7 @@ import { COMPANY } from "@/lib/company";
 
 export const metadata: Metadata = {
   title: "Support: Alastella",
-  description: "How to get help with HazardSign AI, Eyeline Studio and Captain.",
+  description: "How to get help with HazardSign AI, Eyeline Studio, Captain, Xanthe and Pelicity.",
   alternates: { canonical: "/support" },
 };
 
@@ -25,7 +25,7 @@ export default function Support() {
       )}
       <h2 className="legal__h">What to include</h2>
       <ul>
-        <li>Which product you are using: HazardSign AI, Eyeline Studio or Captain.</li>
+        <li>Which product you are using: HazardSign AI, Eyeline Studio, Captain, Xanthe or Pelicity.</li>
         <li>The email address on your account, if you have one.</li>
         <li>What you expected to happen, what happened instead, and a screenshot if you can.</li>
       </ul>
