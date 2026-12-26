@@ -18,6 +18,7 @@
   --captain: #0a66ff;       /* Captain's own colour (its icon's blue), used only on its card */
   --xanthe: #43338a;        /* Xanthe's own colour (iris), used only on its card */
   --pelicity: #855700;      /* Pelicity's amber, darkened so small text is readable */
+  --teranga: #1737a4;       /* Teranga's own colour (cobalt), used only on its card */
 
   --f-display: var(--font-display), ui-sans-serif, system-ui, sans-serif;
   --f-mono: var(--font-mono), ui-monospace, monospace;

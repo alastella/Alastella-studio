@@ -152,15 +152,36 @@ export function Tools() {
             <ButtonLink href={PRODUCTS.pelicity} variant="ink" external>Open Pelicity</ButtonLink>
           </motion.li>
 
+          {/* 06: coming soon. When its site is live, add it to PRODUCTS and give the card a button. */}
+          <motion.li className="tool tool--teranga" variants={card} transition={{ duration: 1, ease: EASE }}>
+            <div className="tool__top">
+              <span className="mono tool__no">06</span>
+              <span className="tool__status tool__status--soon mono"><i />Coming soon</span>
+            </div>
+            <div className="tool__brand">
+              <Image src="/teranga-mark.svg" alt="" width={72} height={72} unoptimized />
+              <div>
+                <h3 className="h3">Teranga</h3>
+                <p className="mono tool__kind">Calorie tracker</p>
+              </div>
+            </div>
+            <p className="body tool__desc">
+              Count calories with a photo. Snap your meal, from jollof rice to a sandwich, and Teranga will estimate its calories, protein, fat and carbs, and show what you have left for the day. We&apos;re building it now.
+            </p>
+            <ul className="tool__facts mono">
+              <li>For iPhone and Android</li>
+              <li>Any food</li>
+              <li>For adults</li>
+            </ul>
+          </motion.li>
+
         </motion.ul>
       </div>
 
       <style>{`
         .tools__head { display: grid; gap: 1.75em; max-width: 46em; margin-bottom: 4.5em; }
-        .shelf { list-style: none; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 1.25em; align-items: stretch; }
-        /* Three on the first row, then two wider ones, so the last row is never left short. */
-        .shelf .tool { grid-column: span 2; }
-        .shelf .tool:nth-child(n+4) { grid-column: span 3; }
+        .shelf { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25em; align-items: stretch; }
+        /* Two full rows of three. */
         .tool { position: relative; display: flex; flex-direction: column; gap: 1.4em; padding: 2em; border-radius: 1.5em; background: #faf9f5;
           box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 8%, transparent); transition: transform .5s var(--ease), box-shadow .5s var(--ease); }
         @media (hover: hover) and (pointer: fine) {
@@ -169,6 +190,7 @@ export function Tools() {
           .tool--captain:hover { transform: translateY(-6px); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 8%, transparent), 0 40px 70px -40px rgba(10,102,255,.45); }
           .tool--xanthe:hover { transform: translateY(-6px); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 8%, transparent), 0 40px 70px -40px rgba(67,51,138,.45); }
           .tool--pelicity:hover { transform: translateY(-6px); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 8%, transparent), 0 40px 70px -40px rgba(245,169,29,.45); }
+          .tool--teranga:hover { transform: translateY(-6px); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 8%, transparent), 0 40px 70px -40px rgba(23,55,164,.45); }
         }
         .tool__top { display: flex; justify-content: space-between; align-items: center; }
         .tool__no { font-size: .8em; color: var(--muted); }
@@ -185,6 +207,7 @@ export function Tools() {
         .tool--captain .tool__kind { color: var(--captain); }
         .tool--xanthe .tool__kind { color: var(--xanthe); }
         .tool--pelicity .tool__kind { color: var(--pelicity); }
+        .tool--teranga .tool__kind { color: var(--teranga); }
         .tool__desc { font-size: 1em; line-height: 1.55; }
         .tool__facts { list-style: none; display: flex; flex-wrap: wrap; gap: .5em; font-size: .72em; margin-top: auto; }
         .tool__facts li { padding: .45em .8em; border-radius: 99px; background: var(--bone-2); color: var(--ink-2); }
@@ -195,7 +218,7 @@ export function Tools() {
         .tool__tape span { font-family: var(--f-mono); font-size: .7em; letter-spacing: .16em; background: var(--tape); padding: .5em 1em; transform: rotate(-3deg); }
         .tool__link { font-size: .78em; color: var(--ink-2); margin-top: auto; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--tape-2); }
         .tool__link:hover { color: var(--ink); }
-        @media (max-width: 1023px) { .shelf { grid-template-columns: 1fr 1fr; } .shelf .tool, .shelf .tool:nth-child(n+4) { grid-column: auto; } .shelf .tool:last-child:nth-child(odd) { grid-column: 1 / -1; } }
+        @media (max-width: 1023px) { .shelf { grid-template-columns: 1fr 1fr; } .shelf .tool:last-child:nth-child(odd) { grid-column: 1 / -1; } }
         @media (max-width: 600px) { .shelf { grid-template-columns: 1fr; } .tool { padding: 1.5em; } }
       `}</style>
     </section>
