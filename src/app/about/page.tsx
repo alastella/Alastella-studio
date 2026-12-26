@@ -33,7 +33,7 @@ export default function About() {
         <li><a href={PRODUCTS.hazardsign} target="_blank" rel="noreferrer">HazardSign AI</a>: sign PDFs, photos and any other file in your browser, without the document leaving your device.</li>
         <li><a href={PRODUCTS.pelicity} target="_blank" rel="noreferrer">Pelicity</a>: pick real hardware parts, see if they fit together, and see what you could build.</li>
       </ul>
-      <p>Coming soon: Teranga, a calorie tracker for iPhone and Android that works from a photo of your meal.</p>
+      <p>Coming soon: <a href={PRODUCTS.teranga} target="_blank" rel="noreferrer">Teranga</a>, a calorie tracker for iPhone and Android that works from a photo of your meal.</p>
 
       <h2 className="legal__h">How we build</h2>
       <ul>

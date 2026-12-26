@@ -152,7 +152,7 @@ export function Tools() {
             <ButtonLink href={PRODUCTS.pelicity} variant="ink" external>Open Pelicity</ButtonLink>
           </motion.li>
 
-          {/* 06: coming soon. When its site is live, add it to PRODUCTS and give the card a button. */}
+          {/* 06: coming soon, with a waitlist */}
           <motion.li className="tool tool--teranga" variants={card} transition={{ duration: 1, ease: EASE }}>
             <div className="tool__top">
               <span className="mono tool__no">06</span>
@@ -173,6 +173,7 @@ export function Tools() {
               <li>Any food</li>
               <li>For adults</li>
             </ul>
+            <ButtonLink href={`${PRODUCTS.teranga}/#waitlist`} variant="ink" external>Join the waitlist</ButtonLink>
           </motion.li>
 
         </motion.ul>

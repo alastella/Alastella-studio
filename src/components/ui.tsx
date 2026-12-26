@@ -59,6 +59,7 @@ export const PRODUCTS = {
   captain: "https://captain.alastella.com",
   xanthe: "https://xanthe.alastella.com",
   pelicity: "https://pelicity.alastella.com",
+  teranga: "https://teranga.alastella.com",
   meetadev: "https://www.meetadev.xyz",
   youWrapped: "https://wrapped.alastella.com",
 };
